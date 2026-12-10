@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MpDesign · Comunicación Digital</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: portfolio de comunicación digital y diseño deportivo, seguro y con energía de matchday
+   IDEA: la tribuna de noche; el sello MpDesign como escudo propio
+   PICTURE: el sello grande sobre azul, después la galería es el protagonista
+   COLOUR and TYPE: azul profundo + naranja del logo; Anton para títulos, Space Grotesk para texto
+   LAYOUT: héroe centrado, secciones por club/cliente con grilla de flyers 4:5, pie de contacto */
+:root{color-scheme:light dark;--bg:light-dark(#f3f5fa,#0a1430);--band:#10204A;--ink:light-dark(#10204A,#eef1f8);--soft:light-dark(#4a5677,#b8c2dc);--accent:#FF6B2C;--card:light-dark(#ffffff,#13234f);--line:light-dark(#d8deeb,#24356a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 'Space Grotesk',system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--band);color:#fff;position:sticky;top:0;z-index:5;padding:10px max(5vw,16px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;font-size:20px}
+.brand span{color:var(--accent)}
+.top nav{display:flex;gap:6px;flex-wrap:wrap}
+.top nav a{text-decoration:none;padding:10px 14px;border-radius:999px;font-size:15px;min-height:44px;display:inline-flex;align-items:center}
+.top nav a:hover,.top nav a:focus-visible{background:rgba(255,255,255,.12);outline:none}
+</style>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio" aria-label="MpDesign, inicio">
+      <svg width="40" height="40" viewBox="0 0 240 240" aria-hidden="true"><circle cx="120" cy="120" r="110" fill="#fff"/><circle cx="120" cy="120" r="70" fill="#FF6B2C"/><text x="120" y="144" text-anchor="middle" font-family="Anton, sans-serif" font-size="68" fill="#10204A">MP</text></svg>
+      Mp<span>Design</span>
+    </a>
+    <nav aria-label="Secciones">
+      <a href="#rosario-central">Rosario Central</a>
+      <a href="#boca-juniors">Boca Juniors</a>
+      <a href="#seleccion-argentina">Selección</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{background:var(--band);color:#fff;text-align:center;padding-top:clamp(36px,6vw,88px);padding-bottom:clamp(48px,7vw,104px);position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 50% 0%,rgba(255,107,44,.18),transparent 70%),repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 2px,transparent 2px 64px);pointer-events:none}
+.seal{width:clamp(200px,32vw,300px);height:auto;display:block;margin:0 auto 22px;position:relative}
+.seal .ring{transform-origin:120px 120px;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.hero h1{font-weight:700;font-size:clamp(44px,7vw,72px);line-height:1.05;letter-spacing:-2px;margin:0;position:relative}
+.hero h1 span{color:var(--accent)}
+.hero p{margin:14px auto 0;max-width:34em;color:#b8c2dc;font-size:17px;position:relative}
+.hero .role{color:#fff;font-size:clamp(20px,2.6vw,26px);font-weight:500;margin-top:12px}
+.hero p a{color:var(--accent);font-weight:700;text-decoration:none}.hero p a:hover,.hero p a:focus-visible{text-decoration:underline}
+.hero .role+p{margin-top:6px}
+</style>
+<section class="band hero" id="inicio">
+  <svg class="seal" viewBox="0 0 240 240" role="img" aria-label="Sello MpDesign">
+    <defs><path id="anillo" d="M120 120 m-88 0 a88 88 0 1 1 176 0 a88 88 0 1 1 -176 0"/></defs>
+    <circle cx="120" cy="120" r="114" fill="none" stroke="#fff" stroke-width="6"/>
+    <g class="ring"><text font-family="'Space Grotesk', sans-serif" font-size="17" font-weight="700" fill="#fff" letter-spacing="5"><textPath href="#anillo">MPDESIGN · MPDESIGN · MPDESIGN · </textPath></text></g>
+    <circle cx="120" cy="120" r="70" fill="#FF6B2C"/>
+    <text x="120" y="144" text-anchor="middle" font-family="Anton, sans-serif" font-size="68" fill="#10204A">MP</text>
+  </svg>
+  <h1>Mp<span>Design</span></h1>
+  <p class="role">Comunicación Digital</p>
+  <p>Actualmente Community Manager y diseñando para <a href="https://www.instagram.com/tmf__tv/" target="_blank" rel="noopener">@tmf__tv</a></p>
+</section>
+
+<style>
+.sec-head{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:12px 24px;margin-bottom:28px;padding-bottom:18px;border-bottom:3px solid var(--line);position:relative}
+.sec-head::after{content:"";position:absolute;left:0;bottom:-3px;width:96px;height:3px;background:linear-gradient(90deg,#1D4FB8 50%,#F5C400 50%)}
+.sec-head h2{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:0;text-wrap:balance}
+.sec-head p{margin:6px 0 0;color:var(--soft);font-size:17px}
+.sec-head p a{color:var(--accent);font-weight:700;text-decoration:none}
+.sec-head p a:hover,.sec-head p a:focus-visible{text-decoration:underline}
+.count{color:var(--soft);font-size:15px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:clamp(12px,2vw,22px)}
+.tile{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;padding:0;cursor:zoom-in;display:block;width:100%;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
+.tile:hover,.tile:focus-visible{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,20,48,.25);outline:3px solid var(--accent);outline-offset:2px}
+.tile img{width:100%;height:100%;object-fit:cover;display:block}
+.boca{background:light-dark(#e9edf6,#0d1a3d)}
+.boca .sec-head::after{background:linear-gradient(90deg,#0B3D91 50%,#F2B705 50%)}
+.arg .sec-head::after{background:linear-gradient(90deg,#6CACE4 50%,#F6B40E 50%)}
+.ph{cursor:default;display:grid;place-items:center;border-style:dashed;color:var(--soft);font-size:14px;text-align:center}
+.ph:hover{transform:none;box-shadow:none;outline:none}
+.ph svg{display:block;margin:0 auto 8px;opacity:.6}
+</style>
+<section class="band" id="rosario-central">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Flyers Rosario Central</h2>
+        <p>Diseños para <a href="https://www.instagram.com/unguerrerodecentral/" target="_blank" rel="noopener">@unguerrerodecentral</a> en Instagram</p>
+      </div>
+      <div class="count" id="count-central"></div>
+    </div>
+    <div class="grid" id="grid-central"></div>
+  </div>
+</section>
+
+<section class="band boca" id="boca-juniors">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Flyers Boca Juniors</h2>
+        <p>Diseños para <a href="https://www.instagram.com/termometroxeneize/" target="_blank" rel="noopener">@termometroxeneize</a> en Instagram</p>
+      </div>
+      <div class="count" id="count-boca"></div>
+    </div>
+    <div class="grid" id="grid-boca"></div>
+  </div>
+</section>
+
+<section class="band arg" id="seleccion-argentina">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Flyers Selección Argentina</h2>
+        <p>Diseños para <a href="https://www.instagram.com/tmf__tv/" target="_blank" rel="noopener">@tmf__tv</a> en Instagram</p>
+      </div>
+      <div class="count" id="count-arg"></div>
+    </div>
+    <div class="grid" id="grid-arg"></div>
+  </div>
+</section>
+
+<style>
+.foot{background:var(--band);color:#fff}
+.foot .wrap{display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.foot h2{font-family:Anton,sans-serif;font-weight:400;font-size:clamp(30px,4vw,44px);line-height:1.05;margin:0 0 6px}
+.foot p{margin:0;color:#b8c2dc}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+.links a{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:10px 18px;border-radius:999px;border:2px solid rgba(255,255,255,.25);text-decoration:none;font-weight:500}
+.links a:hover,.links a:focus-visible{border-color:var(--accent);background:rgba(255,107,44,.12);outline:none}
+.copy{min-height:48px;padding:10px 18px;border-radius:999px;border:0;background:var(--accent);color:#10204A;font:inherit;font-weight:700;cursor:pointer}
+.copy:hover,.copy:focus-visible{background:#fff;outline:none}
+.small{width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:18px;font-size:14px;color:#8d99bb}
+</style>
+<footer class="band foot" id="contacto">
+  <div class="wrap">
+    <div>
+      <h2>¿Hablamos?</h2>
+      <p>Escribime por cualquiera de estos canales.</p>
+    </div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/mat%C3%ADas-p%C3%A9rez-m%C3%BCller-5bb723448/" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>
+        LinkedIn
+      </a>
+      <a href="https://www.instagram.com/matiasagustin_/" target="_blank" rel="noopener">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5v.01"/></svg>
+        @matiasagustin_
+      </a>
+      <a href="mailto:matipe86@gmail.com">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        matipe86@gmail.com
+      </a>
+      <button class="copy" id="copy-mail" type="button">Copiar mail</button>
+    </div>
+    <div class="small">© <span id="yr"></span> MpDesign · Matías Pérez Müller</div>
+  </div>
+</footer>
+
+<style>
+.lb{position:fixed;inset:0;background:rgba(5,10,25,.92);display:none;align-items:center;justify-content:center;z-index:20;padding:56px 16px}
+.lb.open{display:flex}
+.lb img{max-width:min(100%,900px);max-height:100%;object-fit:contain;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.5)}
+.lb button{position:absolute;background:rgba(255,255,255,.1);color:#fff;border:0;border-radius:999px;width:48px;height:48px;font:inherit;font-size:22px;cursor:pointer;display:grid;place-items:center}
+.lb button:hover,.lb button:focus-visible{background:var(--accent);outline:none}
+.lb .x{top:12px;right:12px}.lb .pv{left:12px;top:50%;transform:translateY(-50%)}.lb .nx{right:12px;top:50%;transform:translateY(-50%)}
+</style>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Flyer ampliado">
+  <button class="x" id="lb-x" aria-label="Cerrar">✕</button>
+  <button class="pv" id="lb-pv" aria-label="Anterior">‹</button>
+  <img id="lb-img" alt="">
+  <button class="nx" id="lb-nx" aria-label="Siguiente">›</button>
+</div>
+
+<script>
+{
+  // Agregar flyers acá: rutas a los archivos subidos junto a la página.
+  const SECTIONS = {
+    central: [
+      {src: 'flyers/central-01.jpg', alt: 'Flyer "Juega Central": semifinal ante Boca en el Gigante de Arroyito'},
+      {src: 'flyers/central-02.jpg', alt: 'Flyer "Hoy tenemos Clásico Rosarino" en el Gigante de Arroyito'},
+      {src: 'flyers/central-03.jpg', alt: 'Flyer de partido Rosario Central vs Independiente'},
+      {src: 'flyers/central-04.jpg', alt: 'Flyer "11 inicial" de Rosario Central vs Newell\'s'},
+      {src: 'flyers/central-05.jpg', alt: 'Flyer "Clasificado a la Libertadores 2027"'}
+    ],
+    boca: [
+      {src: 'flyers/boca-01.jpg', alt: 'Flyer "Juega Boca": semifinal ante Rosario Central'},
+      {src: 'flyers/boca-02.jpg', alt: 'Flyer de la final de la Copa Sudamericana: jugador de Boca junto a la bandera y el trofeo'},
+      {src: 'flyers/boca-03.jpg', alt: 'Flyer "Final Copa Argentina" con estética de estampita'}
+    ],
+    arg: [
+      {src: 'flyers/arg-01.jpg', alt: 'Flyer "Juega la Selección": amistoso internacional ante Uruguay'},
+      {src: 'flyers/arg-02.jpg', alt: 'Flyer "Los últimos 90\', gracias Leo": despedida de Messi ante Benín'},
+      {src: 'flyers/arg-03.jpg', alt: 'Flyer "Otra vez, un pasito más": final del Mundial 2026, Argentina vs España'},
+      {src: 'flyers/arg-04.jpg', alt: 'Flyer "Por los pibes de Malvinas": Argentina vs Inglaterra, Maradona y Messi'},
+      {src: 'flyers/arg-05.jpg', alt: 'Flyer de debut en el Mundial 2026: Argentina vs Argelia en el Arrowhead Stadium'},
+      {src: 'flyers/arg-06.jpg', alt: 'Flyer de gol de Nico Paz ante Mauritania, minuto 32'}
+    ]
+  };
+  const PLACEHOLDERS = 6;
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const icon = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-5-5L5 21"/></svg>';
+
+  const lb = document.getElementById('lb');
+  const img = document.getElementById('lb-img');
+  let list = [], cur = 0, last = null;
+  const show = i => { cur = (i + list.length) % list.length; img.src = list[cur].src; img.alt = list[cur].alt; };
+  const open = (key, i) => { list = SECTIONS[key]; last = document.activeElement; show(i); lb.classList.add('open'); document.getElementById('lb-x').focus(); };
+  const close = () => { lb.classList.remove('open'); if (last) last.focus(); };
+
+  for (const key of Object.keys(SECTIONS)) {
+    const items = SECTIONS[key];
+    const grid = document.getElementById('grid-' + key);
+    const count = document.getElementById('count-' + key);
+    if (!grid) continue;
+    if (items.length) {
+      grid.innerHTML = items.map((f, i) => `<button class="tile" data-i="${i}" aria-label="Ampliar: ${esc(f.alt)}"><img src="${esc(f.src)}" alt="${esc(f.alt)}" loading="lazy"></button>`).join('');
+      count.textContent = items.length + (items.length === 1 ? ' diseño' : ' diseños');
+    } else {
+      grid.innerHTML = Array.from({length: PLACEHOLDERS}, (_, i) => `<div class="tile ph"><div>${icon}Flyer ${i + 1}<br>próximamente</div></div>`).join('');
+      count.textContent = 'Galería en armado';
+    }
+    grid.addEventListener('click', e => { const t = e.target.closest('.tile[data-i]'); if (t) open(key, +t.dataset.i); });
+  }
+
+  document.getElementById('lb-x').addEventListener('click', close);
+  document.getElementById('lb-pv').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lb-nx').addEventListener('click', () => show(cur + 1));
+  lb.addEventListener('click', e => { if (e.target === lb) close(); });
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'Escape') close();
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+
+  const cb = document.getElementById('copy-mail');
+  cb.addEventListener('click', async () => {
+    try { await navigator.clipboard.writeText('matipe86@gmail.com'); cb.textContent = '¡Copiado!'; }
+    catch (e) { cb.textContent = 'matipe86@gmail.com'; }
+    setTimeout(() => { cb.textContent = 'Copiar mail'; }, 2000);
+  });
+
+  document.getElementById('yr').textContent = new Date().getFullYear();
+}
+</script>
+</body>
+</html>
