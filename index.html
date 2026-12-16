@@ -43,6 +43,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
     <nav aria-label="Secciones">
       <a href="#rosario-central">Rosario Central</a>
       <a href="#boca-juniors">Boca Juniors</a>
+      <a href="#river-plate">River Plate</a>
       <a href="#seleccion-argentina">Selección</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -87,7 +88,8 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
 .tile{aspect-ratio:4/5;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line);position:relative;padding:0;cursor:zoom-in;display:block;width:100%;font:inherit;color:inherit;transition:transform .2s,box-shadow .2s}
 .tile:hover,.tile:focus-visible{transform:translateY(-4px);box-shadow:0 14px 30px rgba(10,20,48,.25);outline:3px solid var(--accent);outline-offset:2px}
 .tile img{width:100%;height:100%;object-fit:cover;display:block}
-.boca{background:light-dark(#e9edf6,#0d1a3d)}
+.alt{background:light-dark(#e9edf6,#0d1a3d)}
+.river .sec-head::after{background:linear-gradient(90deg,#E30613 50%,#1A1A1A 50%)}
 .boca .sec-head::after{background:linear-gradient(90deg,#0B3D91 50%,#F2B705 50%)}
 .arg .sec-head::after{background:linear-gradient(90deg,#6CACE4 50%,#F6B40E 50%)}
 .ph{cursor:default;display:grid;place-items:center;border-style:dashed;color:var(--soft);font-size:14px;text-align:center}
@@ -107,7 +109,7 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
   </div>
 </section>
 
-<section class="band boca" id="boca-juniors">
+<section class="band boca alt" id="boca-juniors">
   <div class="wrap">
     <div class="sec-head">
       <div>
@@ -120,7 +122,19 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
   </div>
 </section>
 
-<section class="band arg" id="seleccion-argentina">
+<section class="band river" id="river-plate">
+  <div class="wrap">
+    <div class="sec-head">
+      <div>
+        <h2>Flyers River Plate</h2>
+      </div>
+      <div class="count" id="count-river"></div>
+    </div>
+    <div class="grid" id="grid-river"></div>
+  </div>
+</section>
+
+<section class="band arg alt" id="seleccion-argentina">
   <div class="wrap">
     <div class="sec-head">
       <div>
@@ -201,6 +215,9 @@ html{scroll-padding-top:72px;scroll-behavior:smooth}
       {src: 'flyers/boca-01.jpg', alt: 'Flyer "Juega Boca": semifinal ante Rosario Central'},
       {src: 'flyers/boca-02.jpg', alt: 'Flyer de la final de la Copa Sudamericana: jugador de Boca junto a la bandera y el trofeo'},
       {src: 'flyers/boca-03.jpg', alt: 'Flyer "Final Copa Argentina" con estética de estampita'}
+    ],
+    river: [
+      {src: 'flyers/river-01.jpg', alt: 'Flyer "Trofeo de Campeones": River Plate vs Belgrano en el Estadio Mario Alberto Kempes'}
     ],
     arg: [
       {src: 'flyers/arg-01.jpg', alt: 'Flyer "Juega la Selección": amistoso internacional ante Uruguay'},
